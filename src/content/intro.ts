@@ -48,10 +48,8 @@ const introContent: Record<SiteLocale, IntroContent> = {
   en: {
     body: [
       ...paragraphsToPortableText([
-        "I've done product design for 7 years. Now I ship products from zero to one with AI: I take a project from idea through development to its first organic traffic.",
-        "I'm not just vibe coding. I understand the architecture and the whole cycle, from design to production.",
-        "I've tested my organic traffic method on several of my own projects. Paid traffic is a different job: it needs marketing and gets scaled per project.",
-        'Latest project: HireClover, an AI job aggregator, built solo and live with real users.',
+        'Seven years in product design. Now I take products from zero to first organic traffic with AI, and I understand the architecture, not just vibe coding.',
+        'My method is tested on several of my own projects. Latest: HireClover, an AI job aggregator, built solo and live with real users.',
       ]),
       createBlock(
         'intro-topnetics-en',
@@ -80,10 +78,8 @@ const introContent: Record<SiteLocale, IntroContent> = {
   ru: {
     body: [
       ...paragraphsToPortableText([
-        'Семь лет занимаюсь продуктовым дизайном. Теперь запускаю продукты с нуля с помощью ИИ: веду проект от идеи через разработку до первого органического трафика.',
-        'Это не просто vibe coding. Я понимаю архитектуру и весь цикл, от дизайна до продакшена.',
-        'Свой метод органического трафика я проверил на нескольких своих проектов. Платный трафик это отдельная работа: нужен маркетинг, и масштабируется он под каждый проект.',
-        'Последний проект: HireClover, ИИ-агрегатор вакансий. Сделал один, работает с реальными пользователями.',
+        'Семь лет в продуктовом дизайне. Теперь с ИИ довожу продукты от нуля до первого органического трафика, и это не просто vibe coding: я понимаю архитектуру.',
+        'Метод проверил на нескольких своих проектах. Последний: HireClover, ИИ-агрегатор вакансий, сделан один, с реальными пользователями.',
       ]),
       createBlock(
         'intro-topnetics-ru',
@@ -112,10 +108,8 @@ const introContent: Record<SiteLocale, IntroContent> = {
   ua: {
     body: [
       ...paragraphsToPortableText([
-        'Сім років займаюся продуктовим дизайном. Тепер запускаю продукти з нуля за допомогою ШІ: веду проєкт від ідеї через розробку до перших органічних відвідувачів.',
-        'Це не просто vibe coding. Я розумію архітектуру і весь цикл, від дизайну до продакшену.',
-        'Свій метод органічного трафіку я перевірив на кількох власних проєктах. Платний трафік це окрема робота: він потребує маркетингу і масштабується під кожен проєкт.',
-        'Останній проєкт: HireClover, ШІ-агрегатор вакансій. Зробив сам, працює з реальними користувачами.',
+        'Сім років у продуктовому дизайні. Тепер з ШІ веду продукти від нуля до перших органічних відвідувачів, і це не просто vibe coding: я розумію архітектуру.',
+        'Метод перевірив на кількох власних проєктах. Останній: HireClover, ШІ-агрегатор вакансій, зроблений сам, із реальними користувачами.',
       ]),
       createBlock(
         'intro-topnetics-ua',
