@@ -12,9 +12,9 @@ const interTight = Inter_Tight({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL || 'http://localhost:3001'),
-  title: 'Vadym Mirvald — Product Designer & Design Engineer',
+  title: 'Vadym Mirvald — Product designer shipping products from zero to one with AI',
   description:
-    'Product designer and design engineer: I design products in Figma and ship them in React, with AI built into the product itself.',
+    'Product designer with 7 years of experience. I ship products from zero to one with AI, from idea through development to the first organic traffic.',
 }
 
 export default function RootLayout({
@@ -33,9 +33,9 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@type': 'Person',
               name: 'Vadym Mirvald',
-              jobTitle: 'Product Designer & Design Engineer',
+              jobTitle: 'Product Designer',
               description:
-                'Product designer and design engineer: I design products in Figma and ship them in React, with AI built into the product itself.',
+                'Product designer with 7 years of experience. I ship products from zero to one with AI, from idea through development to the first organic traffic.',
             }),
           }}
         />

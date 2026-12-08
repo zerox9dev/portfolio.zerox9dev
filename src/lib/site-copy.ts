@@ -40,7 +40,7 @@ type SiteDictionary = {
 const dictionaries: Record<SiteLocale, SiteDictionary> = {
   en: {
     profileName: 'Vadym Mirvald',
-    role: 'Product Designer & Design Engineer',
+    role: 'Product designer shipping products from zero to one with AI',
     tabs: {
       own: 'My products',
       client: 'Commercial',
@@ -80,7 +80,7 @@ const dictionaries: Record<SiteLocale, SiteDictionary> = {
   },
   ru: {
     profileName: 'Vadym Mirvald',
-    role: 'Product Designer & Design Engineer',
+    role: 'Продуктовый дизайнер, запускаю продукты с нуля с помощью ИИ',
     tabs: {
       own: 'Мои продукты',
       client: 'Коммерческие',
@@ -120,7 +120,7 @@ const dictionaries: Record<SiteLocale, SiteDictionary> = {
   },
   ua: {
     profileName: 'Vadym Mirvald',
-    role: 'Product Designer & Design Engineer',
+    role: 'Продуктовий дизайнер, запускаю продукти з нуля за допомогою ШІ',
     tabs: {
       own: 'Мої продукти',
       client: 'Комерційні',
